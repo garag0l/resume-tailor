@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 829 642" width="829" role="img" aria-label="match_report.py comparing a resume to a job description: score, gaps and relevant bullets">
+<rect width="100%" height="100%" rx="10" fill="#0d1117"/>
+<rect width="100%" height="32" rx="10" fill="#161b22"/><rect y="20" width="100%" height="12" fill="#161b22"/>
+<circle cx="20" cy="16" r="6" fill="#ff5f56"/><circle cx="40" cy="16" r="6" fill="#ffbd2e"/><circle cx="60" cy="16" r="6" fill="#27c93f"/>
+<g font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="13.5" xml:space="preserve">
+<text x="18" y="57" fill="#e6edf3" font-weight="bold">$ python3 scripts/match_report.py --resume resume.md --jd job.txt</text>
+<text x="18" y="77" fill="#79c0ff" font-weight="bold">MATCH SCORE: 56%  (14/25 key terms covered)</text>
+<text x="18" y="117" fill="#ff7b72">Gaps in REQUIRED skills (address or be ready to explain):</text>
+<text x="18" y="137" fill="#ff7b72">  - oscp</text>
+<text x="18" y="157" fill="#ff7b72">  - automation</text>
+<text x="18" y="197" fill="#79c0ff">Other missing keywords (add if you truthfully have them):</text>
+<text x="18" y="217" fill="#e6edf3">  docker, kubernetes, incident response, public speaking, red team, threat hunting, conference,</text>
+<text x="18" y="237" fill="#e6edf3">    engineering, exercises</text>
+<text x="18" y="277" fill="#79c0ff">Experience the posting asks for:</text>
+<text x="18" y="297" fill="#e6edf3">  - 5+ years: - Minimum 5 years of experience in application security or penetration testing</text>
+<text x="18" y="337" fill="#56d364">Covered — mirror this JD's wording where your resume already earns it:</text>
+<text x="18" y="357" fill="#e6edf3">  security, burp suite, penetration testing, amazon web services, gwapt, python, active directory,</text>
+<text x="18" y="377" fill="#e6edf3">    engineer, senior, web application, apis, applications, cloud, detection</text>
+<text x="18" y="417" fill="#79c0ff">Your most relevant bullets (lead with these):</text>
+<text x="18" y="437" fill="#e6edf3">  - [active directory, amazon web services, burp suite, python, security, web application] Python,</text>
+<text x="18" y="457" fill="#e6edf3">    Burp Suite, web application security, Active Directory, AWS, Sigma</text>
+<text x="18" y="477" fill="#e6edf3">  - [apis, applications, penetration testing] Led penetration testing of web applications and</text>
+<text x="18" y="497" fill="#e6edf3">    internal APIs across 40+ enterprise systems.</text>
+<text x="18" y="517" fill="#e6edf3">  - [amazon web services, cloud, security] Ran AWS cloud security reviews covering IAM and S3</text>
+<text x="18" y="537" fill="#e6edf3">    exposure across 12 accounts.</text>
+<text x="18" y="557" fill="#e6edf3">  - [burp suite, web application] Delivered 50+ web application penetration tests using Burp Suite</text>
+<text x="18" y="577" fill="#e6edf3">    for financial clients.</text>
+<text x="18" y="597" fill="#e6edf3">  - [python] Built Python tooling that automated reconnaissance and finding triage, cutting</text>
+<text x="18" y="617" fill="#e6edf3">    assessment setup time by 60%.</text>
+</g></svg>

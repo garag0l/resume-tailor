@@ -1,0 +1,19 @@
+Senior Application Security Engineer
+
+About the role:
+We are seeking a Senior Application Security Engineer to lead our offensive security efforts.
+You will perform penetration testing of web applications and APIs, run red team exercises, and
+partner with engineering to remediate findings.
+
+Requirements:
+- Minimum 5 years of experience in application security or penetration testing
+- Strong hands-on experience with Burp Suite and web application testing
+- Experience writing detection content; Sigma rules a strong plus
+- Proficiency in Python for tooling and automation
+- Familiarity with AWS cloud security and Active Directory
+- OSCP or GWAPT certification required
+
+Nice to have:
+- Experience with incident response and threat hunting
+- Kubernetes and Docker security
+- Public speaking or conference talks

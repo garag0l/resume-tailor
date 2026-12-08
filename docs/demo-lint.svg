@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 805 522" width="805" role="img" aria-label="resume_lint.py flagging weak bullets, missing metrics and pronouns in a resume">
+<rect width="100%" height="100%" rx="10" fill="#0d1117"/>
+<rect width="100%" height="32" rx="10" fill="#161b22"/><rect y="20" width="100%" height="12" fill="#161b22"/>
+<circle cx="20" cy="16" r="6" fill="#ff5f56"/><circle cx="40" cy="16" r="6" fill="#ffbd2e"/><circle cx="60" cy="16" r="6" fill="#27c93f"/>
+<g font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="13.5" xml:space="preserve">
+<text x="18" y="57" fill="#e6edf3" font-weight="bold">$ python3 scripts/resume_lint.py weak-resume.md</text>
+<text x="18" y="77" fill="#79c0ff" font-weight="bold">RESUME QUALITY: 18/100   (7 bullets, 10 warnings)</text>
+<text x="18" y="117" fill="#ff7b72">  [!] contact-info: No email found near the top — add your contact info (email, phone).</text>
+<text x="18" y="137" fill="#ff7b72">  [!] references-line: Remove "References available upon request" — it wastes a line; provide</text>
+<text x="18" y="157" fill="#e6edf3">      references separately.</text>
+<text x="18" y="177" fill="#ff7b72">  [!] weak-opener: Weak opener — start with an action verb and an outcome, not "Responsible…":</text>
+<text x="18" y="197" fill="#e6edf3">      "Responsible for monitoring security alerts and tickets."</text>
+<text x="18" y="217" fill="#ff7b72">  [!] weak-opener: Weak opener — start with an action verb and an outcome, not "Worked…":</text>
+<text x="18" y="237" fill="#e6edf3">      "Worked on various projects with the team."</text>
+<text x="18" y="257" fill="#ff7b72">  [!] weak-opener: Weak opener — start with an action verb and an outcome, not "Helped…":</text>
+<text x="18" y="277" fill="#e6edf3">      "Helped with incident response when needed."</text>
+<text x="18" y="297" fill="#ff7b72">  [!] weak-opener: Weak opener — start with an action verb and an outcome, not "Participated…":</text>
+<text x="18" y="317" fill="#e6edf3">      "Participated in weekly meetings and training sessions."</text>
+<text x="18" y="337" fill="#ff7b72">  [!] weak-opener: Weak opener — start with an action verb and an outcome, not "Duties…":</text>
+<text x="18" y="357" fill="#e6edf3">      "Duties included resetting passwords and imaging laptops."</text>
+<text x="18" y="377" fill="#ff7b72">  [!] weak-opener: Weak opener — start with an action verb and an outcome, not "Involved…":</text>
+<text x="18" y="397" fill="#e6edf3">      "Involved in helpdesk ticket triage."</text>
+<text x="18" y="417" fill="#ff7b72">  [!] quantify: 7 of 7 bullets have no number. Quantify results (%, $, time saved, scale)</text>
+<text x="18" y="437" fill="#e6edf3">      wherever it's true.</text>
+<text x="18" y="457" fill="#ff7b72">  [!] no-pronouns: Remove first-person pronouns ("I", "my", "we") from bullets (1 found).</text>
+<text x="18" y="477" fill="#e3b341">  [.] date-format: Abbreviate months for consistency ("Jul." not "July"), e.g. "Jan 2023 –</text>
+<text x="18" y="497" fill="#e6edf3">      Present".</text>
+</g></svg>
